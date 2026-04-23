@@ -1,2 +1,2 @@
 # kotlin-starter
-Empty Kotlin project built with Gradle
+A starter Kotlin hello world app built with Gradle.
